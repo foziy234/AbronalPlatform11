@@ -1,0 +1,94 @@
+/* --- መሠረታዊ የገጽ መዋቅር --- */
+html {
+    font-size: 14px;
+    position: relative;
+    min-height: 100%;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #e4e8ef 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 60px;
+    color: #333;
+}
+
+/* --- የካርድ ስታይል --- */
+.card {
+    border: none !important;
+    border-radius: 8px !important;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1) !important;
+    padding: 20px !important;
+    margin-bottom: 20px;
+    background: #ffffff !important;
+    transition: transform 0.2s ease-in-out;
+}
+
+    .card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 4px 10px rgba(0,0,0,0.15) !important;
+    }
+
+/* ባለቀለም ካርዶች (ለአድሚን ወይም ለስታቲስቲክስ) */
+.card-blue {
+    background-color: #0d6efd !important;
+    color: white !important;
+}
+
+.card-green {
+    background-color: #198754 !important;
+    color: white !important;
+}
+
+.card-cyan {
+    background-color: #0dcaf0 !important;
+    color: #000 !important;
+}
+
+/* የንዑስ ክፍሎች ርዕስ (Custom Header) */
+.card-header-custom {
+    font-weight: bold;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    background-color: #e9ecef;
+    color: #333;
+}
+
+/* --- የፎርም እና የቁልፍ Focus ስታይል --- */
+.btn:focus, .form-control:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb !important;
+}
+
+/* --- የአድሚን ፓነል ስታይል --- */
+.alert-warning {
+    background-color: #ffc107 !important;
+    color: #000 !important;
+    font-weight: bold;
+    border-radius: 5px !important;
+    padding: 15px !important;
+    border: none !important;
+}
+
+/* --- የቁልፎች ስታይል --- */
+.btn-outline-primary {
+    border-radius: 8px;
+    padding: 10px 20px;
+    transition: all 0.3s;
+}
+
+    .btn-outline-primary:hover {
+        background-color: #0d3b66;
+        color: white;
+    }
+
+.container {
+    padding-top: 2rem;
+}

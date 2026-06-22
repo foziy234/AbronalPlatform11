@@ -1,0 +1,79 @@
+﻿@{
+    ViewData["Title"] = "System Reports";
+}
+
+<div class="container mt-5">
+    <div class="alert mb-0" style="background-color: #ffc107; color: black; font-weight: bold; border-radius: 0;">
+        Admin Control Panel
+    </div>
+    <div class="p-3 bg-white border mb-4">
+        <h5>System Wide Overview</h5>
+        <a asp-controller="Users" asp-action="Index" class="btn btn-dark">Manage Users</a>
+        <a asp-controller="Projects" asp-action="Index" class="btn btn-primary">All Projects</a>
+        <a asp-controller="Home" asp-action="SystemReports" class="btn btn-secondary">System Reports</a>
+    </div>
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h2 class="text-primary"><i class="bi bi-bar-chart-line"></i> System Reports</h2>
+        </div>
+        <a href="javascript:window.print()" class="btn btn-outline-dark"><i class="bi bi-printer"></i> Print Report</a>
+    </div>
+
+    <div class="row mb-4">
+        <div class="col-md-3">
+            <div class="card card-projects text-center p-3">
+                <h6 class="text-white">Total Projects</h6>
+                <h3 class="fw-bold text-white">45</h3>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card card-tickets text-center p-3">
+                <h6 class="text-white">Completed Tasks</h6>
+                <h3 class="fw-bold text-white">120</h3>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card card-pending text-center p-3" style="background-color: #ffc107 !important;">
+                <h6 class="text-dark">Pending Tickets</h6>
+                <h3 class="fw-bold text-dark">12</h3>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card card-clients text-center p-3">
+                <h6 class="text-white">Active Clients</h6>
+                <h3 class="fw-bold text-white">28</h3>
+            </div>
+        </div>
+    </div>
+
+    <div class="card shadow-sm border-0">
+        <div class="card-header bg-dark text-white fw-bold">Detailed Analytics</div>
+        <div class="card-body">
+            <table class="table table-hover">
+                <thead class="table-light">
+                    <tr>
+                        <th>Report Name</th>
+                        <th>Date Generated</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Monthly Project Performance</td>
+                        <td>2026-06-20</td>
+                        <td><span class="badge bg-success">Ready</span></td>
+                        <td><button class="btn btn-sm btn-primary">Download</button></td>
+                    </tr>
+                    <tr>
+                        <td>Ticket Resolution Time</td>
+                        <td>2026-06-19</td>
+                        <td><span class="badge bg-warning">Processing</span></td>
+                        <td><button class="btn btn-sm btn-secondary">View</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
